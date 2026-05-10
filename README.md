@@ -232,3 +232,4 @@ Vérifiez que le frontend tourne bien sur `http://localhost:5173`
 **Fichier Excel non reconnu :**
 - Vérifiez que les colonnes s'appellent bien `Marque`, `Modele`, `Immatriculation`
 - Le service cherche aussi des variantes : `Brand`, `Make`, `Model`, `Plaque`, etc.
+# vehicle-inspection
